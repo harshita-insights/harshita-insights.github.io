@@ -6,9 +6,10 @@ import {
 import { BrandIcon, SocialLinks } from './components/Links'
 import { asset, social } from './site'
 import { Projects } from './components/Projects'
+import { Certificates } from './components/Certificates'
 
 const navigation = [
-  ['Work', '#work'], ['About', '#about'], ['Skills', '#skills'], ['Approach', '#approach'],
+  ['Work', '#work'], ['About', '#about'], ['Skills', '#skills'], ['Certificates', '#certificates'], ['Approach', '#approach'],
 ]
 
 const skills = [
@@ -205,6 +206,7 @@ export default function App() {
       <Projects />
       <About />
       <Skills />
+      <Certificates />
       <Approach />
       <Contact />
     </main>
