@@ -2,6 +2,7 @@ import { asset } from '../site'
 import { ExternalLink } from './Links'
 
 const certificates = [
+  { file: 'python-programming', title: 'Programming in Python', date: 'December 2026' },
   { file: 'data-analytics-generative-ai', title: 'Advanced Certification in Data Analytics with Generative AI', date: 'December 2026' },
   { file: 'sql-for-data-analysis', title: 'SQL for Data Analysis', date: 'December 2026' },
   { file: 'power-bi-data-visualization', title: 'Data Visualization with Power BI', date: 'October 2026' },
